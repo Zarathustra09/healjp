@@ -48,9 +48,17 @@ src/
   router/index.ts         # all routes defined here; only Home is eagerly imported
   stores/projects.ts      # Pinia store: project list, tag filter, lookup by slug
   types/portfolio.ts      # Project interface — shared content shape
+public/
+  assets/img/projects/    # real project screenshots, one folder per project
 e2e/
   vue.spec.ts            # smoke test against the Home hero heading
 ```
+
+## Content & assets
+
+Real project copy and screenshots live in **[PROJECTS.md](PROJECTS.md)** — treat it as the source of truth when populating `src/stores/projects.ts` or building out `ProjectDetailView`. It has, per project: live URL, type, description, tags, and (where captured) a table mapping each screenshot to a title/badge/description. This content originated in a sibling project, `heal`, an earlier iteration of this same portfolio.
+
+Screenshots are stored under `public/assets/img/projects/<project>/<screen>.jpg`. Because they live in `public/` (not `src/assets/`), Vite serves them as static files at the site root — reference them as a **plain absolute URL string** (`/assets/img/projects/alberto/dashboard.jpg`), **not** as a module import and **not** via the `@/` alias. `PROJECTS.md` has the full path list.
 
 ## Styling rules — read this before touching any CSS
 
@@ -74,7 +82,7 @@ Component styling rules:
 
 ## Roadmap / what's next
 
-- [ ] Replace the single placeholder project in `src/stores/projects.ts` with real project entries
+- [ ] Replace the single placeholder project in `src/stores/projects.ts` with the six real projects documented in [PROJECTS.md](PROJECTS.md) (content is ready — this is a wiring task, not research); extend `Project` in `src/types/portfolio.ts` with a `screenshots` field and render them on `ProjectDetailView`
 - [ ] Add a resume PDF to `public/` and link it from `AboutView` / `AppNavbar`
 - [ ] Wire the Contact form to a real backend or email service (currently just flips a local `submitted` flag, no request is sent)
 - [ ] Add page-level SEO meta tags and an Open Graph image per route
