@@ -29,12 +29,14 @@ onBeforeUnmount(() => {
   >
     <div class="w-[min(94vw,74rem)]">
       <h1
-        class="mb-5 flex flex-col items-center gap-1 text-sm tracking-wide text-base-content/70"
+        class="mb-5 flex flex-col items-center gap-2 text-sm tracking-wide text-base-content/70"
       >
-        <strong class="text-base font-semibold uppercase tracking-[0.13em] text-base-content">
+        <span class="text-xs font-medium uppercase tracking-[0.2em] text-base-content/60">
           Joshua Pardo
+        </span>
+        <strong class="text-lg font-semibold uppercase tracking-[0.13em] text-base-content sm:text-xl">
+          Full-Stack Development
         </strong>
-        <span>Full-stack developer from Biñan, Laguna</span>
       </h1>
 
       <h2

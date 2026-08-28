@@ -1,12 +1,17 @@
+export interface Screenshot {
+  src: string
+  title: string
+  badge: string
+}
+
 export interface Project {
   slug: string
   title: string
+  type: string
   summary: string
-  description: string
   tech: string[]
-  repoUrl?: string
   liveUrl?: string
-  year: number
+  screenshots: Screenshot[]
 }
 
 export interface Panel {

@@ -35,8 +35,7 @@ export const useDeckStore = defineStore('deck', () => {
       kickerLabel: 'Selected Work',
       title: 'Things I have actually shipped',
       paragraphs: [
-        "A handful of the projects I've built end-to-end — from database schema to the interface someone actually clicks through. Each one started as a real problem for a real user, not a portfolio exercise.",
-        "I care about the parts that don't show up in a screenshot: clean data models, sensible permissions, and interfaces that hold up once real people start using them daily.",
+        "A handful of the projects I've built end-to-end — from database schema to the interface someone actually clicks through, each one solving a real problem for a real user.",
       ],
       media: 'https://placehold.co/1920x1080/0a0a0a/f4f4f1?text=Selected+Work',
       mobileObjectPosition: '72% center',
@@ -48,7 +47,7 @@ export const useDeckStore = defineStore('deck', () => {
       kickerLabel: 'About',
       title: 'Code, curiosity, and the long way round',
       paragraphs: [
-        "I'm Joshua, a full-stack developer from Biñan, Laguna, and someone who tends to meet a new idea by picking it apart to see how it works.",
+        "I'm Joshua, a full-stack developer, and someone who tends to meet a new idea by picking it apart to see how it works.",
         "Most of my time goes into building web applications — Laravel and PHP on the backend, Vue and TypeScript on the front — but I'm just as interested in the systems around the code: how a database is shaped, how a deploy is put together, how a team's workflow holds up under pressure.",
         "I don't chase every new framework that shows up. What matters to me is whether something actually solves a problem, makes a workflow less painful, or lets me build something more reliable than what came before.",
         "Outside of that, I'm usually still tinkering — reading through documentation for fun, rebuilding a small tool a cleaner way, or just poking at something new to see what it's good for.",

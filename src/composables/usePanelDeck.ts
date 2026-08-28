@@ -26,6 +26,11 @@ export function usePanelDeck() {
     return !(atTop || atBottom)
   }
 
+  function isInsideDome(target: EventTarget | null): boolean {
+    if (!(target instanceof Element)) return false
+    return Boolean(target.closest('.dome-viewport'))
+  }
+
   function lockWheel() {
     wheelLocked = true
     const delay = prefersReducedMotion() ? WHEEL_LOCK_MS_REDUCED : WHEEL_LOCK_MS
@@ -51,6 +56,7 @@ export function usePanelDeck() {
 
   function handleTouchStart(event: TouchEvent) {
     if (isInsideScrollableContent(event.target)) return
+    if (isInsideDome(event.target)) return
     const touch = event.touches[0]
     if (!touch) return
     touchActive = true
